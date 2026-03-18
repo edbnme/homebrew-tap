@@ -3,7 +3,7 @@ cask "pen" do
   name "pen"
   desc "AI-powered browser performance engineering via MCP"
   homepage "https://github.com/edbnme/pen"
-  version "0.1.0"
+  version "0.2.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "pen" do
   on_macos do
     on_intel do
       url "https://github.com/edbnme/pen/releases/download/v#{version}/pen_#{version}_darwin_amd64.tar.gz"
-      sha256 "e87399b2f1fcb817b58d02b1e0b2b0af54fe15c0bb9ae828248321c0d8e19746"
+      sha256 "e2b646f0668ca78b3b484bd520d2aa28123bc0cb0acb866dca96f33797bfb730"
     end
     on_arm do
       url "https://github.com/edbnme/pen/releases/download/v#{version}/pen_#{version}_darwin_arm64.tar.gz"
-      sha256 "63fd860673ca722a751fe99e864e53a7107e6989970d7c883fe4c564c32a4dab"
+      sha256 "01e2787ee3be86bd0053881e19a74375a6724e311e1bc30fc767fd65f9109376"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/edbnme/pen/releases/download/v#{version}/pen_#{version}_linux_amd64.tar.gz"
-      sha256 "a2b31da930d84fceb5a3e56f9fa30385f95acb23d36053768ea0914d5d877ece"
+      sha256 "54cee35bb63bc6aaf1bbd0f8fc17ffca041fa89e791e49ed579f33f417ce3807"
     end
     on_arm do
       url "https://github.com/edbnme/pen/releases/download/v#{version}/pen_#{version}_linux_arm64.tar.gz"
-      sha256 "67128eb4675f8e8f4bdb629b8159603c70bbbecb6b575293fbe9005139f8b14d"
+      sha256 "abf098d8446d87108a9684e1577695b087ceff52ab4d3af2f44d1d3435a16653"
     end
   end
 
